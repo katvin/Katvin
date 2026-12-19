@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 15 repositories
+                            Contributed to 14 repositories
                         </div>
                     </section>
                 </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2908 Commits
+                            2905 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -94,7 +94,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
                             </svg>
-                            60 issue comments
+                            57 issue comments
                         </div>
                     </section>
                     <section>
@@ -145,7 +145,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                             </svg>
-                            22 Repositories
+                            21 Repositories
                         </h2>
                         <div class="row">
                             <section>
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="250.37544298770263" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="250.37544298770263" y="0" width="140.01354552987738" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="390.38898851758" y="0" width="36.14480534514988" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="426.5337938627299" y="0" width="15.885694719505592" height="8" fill="#c6538c"/>
-                    <rect mask="url(#languages-bar)" x="442.41948858223543" y="0" width="8.439973892038497" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="450.859462474274" y="0" width="7.122482591201215" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="457.9819450654752" y="0" width="2.000454124362487" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="459.9823991898377" y="0" width="0.017600810162331306" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="250.25509139749263" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="250.25509139749263" y="0" width="140.09393140210355" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="390.3490227995962" y="0" width="36.16555713522218" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="426.51457993481836" y="0" width="15.894815161539348" height="8" fill="#c6538c"/>
+                    <rect mask="url(#languages-bar)" x="442.4093950963577" y="0" width="8.444819527939723" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="450.8542146242974" y="0" width="7.126571816806799" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="457.9807864411042" y="0" width="2.0016026435934426" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="459.9823890846976" y="0" width="0.017610915302312097" height="8" fill="#384d54"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -1306,7 +1306,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 19 Dec 2026, 14:05:57  with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 19 Dec 2026, 15:05:49  with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
